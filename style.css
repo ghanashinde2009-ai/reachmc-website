@@ -1,0 +1,214 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BACKGROUND */
+body {
+  background: url("bg.png") center / cover fixed no-repeat;
+  color: white;
+  scroll-behavior: smooth;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.65);
+  z-index: -1;
+}
+
+/* GLOBAL SECTION SPACING */
+.section {
+  padding: 120px 40px;
+}
+
+/* TOP BAR */
+.top-bar {
+  background: #8e5bff;
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+}
+
+/* NAVBAR */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: rgba(0,0,0,0.8);
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.nav-left img {
+  height: 40px;
+}
+
+.site-name {
+  margin-left: 10px;
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px rgba(185,140,255,0.8);
+}
+
+/* NAV LINKS */
+.nav-right a {
+  margin-left: 22px;
+  color: #ddd;
+  text-decoration: none;
+}
+
+.nav-right a:hover {
+  color: white;
+}
+
+.nav-store {
+  background: #00c29a;
+  padding: 6px 14px;
+  border-radius: 6px;
+  color: black !important;
+}
+
+/* HERO */
+.hero {
+  min-height: calc(100vh - 120px);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-title {
+  font-size: 80px;
+  margin: 20px 0;
+}
+
+.hero-title span {
+  color: #b98cff;
+}
+
+.hero-buttons {
+  margin: 30px 0;
+}
+
+/* BUTTONS */
+.btn {
+  background: #8e5bff;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  margin: 6px;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.discord {
+  background: #5865f2;
+}
+
+.store {
+  background: #00c29a;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  background: rgba(255,255,255,0.05);
+}
+
+/* FEATURES */
+.features h2,
+.join h2,
+.store-section h2,
+.discord-section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.feature {
+  background: rgba(255,255,255,0.1);
+  padding: 25px;
+  border-radius: 14px;
+  text-align: center;
+}
+
+/* JOIN */
+.join {
+  background: rgba(255,255,255,0.05);
+  text-align: center;
+}
+
+.join-steps {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 30px 0;
+}
+
+/* DISCORD SECTION */
+.discord-section {
+  background: rgba(88,101,242,0.15);
+  text-align: center;
+}
+
+.discord-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.discord-box img {
+  width: 120px;
+}
+
+.discord-text p {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+/* STORE */
+.store-section {
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  padding: 30px;
+  text-align: center;
+  background: rgba(0,0,0,0.85);
+}
+.btn,
+.btn:visited,
+.btn:hover,
+.btn:active {
+  text-decoration: none;
+  color: white;
+}
+.discord-section .btn.discord {
+  margin-top: 20px;
+}
